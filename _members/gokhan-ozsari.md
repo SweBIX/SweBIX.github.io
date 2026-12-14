@@ -1,11 +1,11 @@
 ---
 first_name: "Gökhan"
-last_name: "ÖZSARI"
+last_name: "Özsari"
 
 affiliations:
   - Data Centre
   - Chalmers E-commons
-  - scilifelab
+  - SciLifeLab
   - Chalmers
 
 city: "Göteborg"
@@ -17,4 +17,4 @@ github: gozsari
 ---
 
 Data Engineer at SciLifeLab Data Centre
-Project Coordinator at [SciLifeLab OMERO Project](https://omero.scilifelab.se/)
+Project Coordinator for the [SciLifeLab OMERO Project](https://omero.scilifelab.se/)
