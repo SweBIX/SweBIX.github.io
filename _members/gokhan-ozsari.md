@@ -3,10 +3,9 @@ first_name: "Gökhan"
 last_name: "Özsari"
 
 affiliations:
-  - Data Centre
-  - Chalmers E-commons
-  - SciLifeLab
-  - Chalmers
+  - dc
+  - scilifelab
+  - chalmers
 
 city: "Göteborg"
 
