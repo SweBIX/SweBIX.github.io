@@ -16,5 +16,5 @@ orcid: 0000-0002-3023-9843
 github: gozsari
 ---
 
-Data Engineer at SciLifeLab Data Centre
+Data Engineer at SciLifeLab Data Centre. 
 Project Coordinator for the [SciLifeLab OMERO Project](https://omero.scilifelab.se/)
