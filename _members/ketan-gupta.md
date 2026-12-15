@@ -13,6 +13,9 @@ city: "Gothenburg"
 email: ketan.gupta@gu.se
 orcid: 0009-0000-9875-7324
 github: ketang99
+
+roles:
+  - member
 ---
 
 Researcher at CCI, University of Gothenburg.
