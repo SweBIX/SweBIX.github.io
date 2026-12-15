@@ -7,7 +7,7 @@ affiliations:
   - scilifelab
   - chalmers
 
-city: "Göteborg"
+city: "Gothenburg"
 
 email: gokhan.ozsari@scilifelab.se
 website: https://github.com/gozsari

@@ -3,9 +3,9 @@ first_name: "Ketan"
 last_name: "Gupta"
 
 affiliations:
-  - cci
   - imt
   - scilifelab
+  - cci
   - gu
 
 city: "Gothenburg"

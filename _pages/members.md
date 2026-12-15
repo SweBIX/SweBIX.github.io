@@ -1,9 +1,6 @@
 ---
 title: Members
 permalink: /members/
-moderators:
-  - jonas-windhager
-  - rafael-camacho
 ---
 
 SweBIX members work on the computational side of bioimaging across Sweden. Want to be listed? [Join us](/#join-us).
