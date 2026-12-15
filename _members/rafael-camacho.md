@@ -14,6 +14,9 @@ email: rafael.camacho@gu.se
 website: https://camachodejay.github.io/
 orcid: 0000-0003-2325-6407
 github: CamachoDejay
+
+roles:
+  - member
 ---
 
 Head of Unit – Operations at CCI and Head of Unit at IMT Gothenburg; SSF Research Infrastructure Fellow.
