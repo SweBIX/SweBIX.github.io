@@ -24,7 +24,7 @@ last_name: "Hu"
 # Use keys from _organizations/ (file name without .md); add missing ones based
 # on _organizations/_template.md.
 affiliations:
-  - Luminous Cell Imaging (LCI) core facility # unit
+  - lci # unit
   - ki # site-bound organization (university)
 
 city: "Stockholm" # where you work
@@ -37,9 +37,12 @@ city: "Stockholm" # where you work
 # photo, your GitHub avatar is shown if you provide a GitHub handle, otherwise
 # your initials.
 
-email: # jianjiang.hu@ki.se
-orcid: # 0000-0001-5382-591X
+email: jianjiang.hu@ki.se
+orcid: 0000-0001-5382-591X
+github: hujianjiang
 
+roles:
+  - member
 
 # Free text after the closing "---" appears on your profile page. Don't repeat
 # the fields above. Markdown and Liquid are processed, so avoid "{{" and "{%".
