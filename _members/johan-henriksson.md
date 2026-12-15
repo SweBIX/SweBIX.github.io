@@ -12,6 +12,9 @@ email: johan.henriksson@umu.se
 website: https://www.henlab.org
 orcid: 0000-0002-7745-2844
 github: mahogny
+
+roles:
+  - member
 ---
 
 Group leader and associate professor; computational jack of all trades with a recent love for the pipette.

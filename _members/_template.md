@@ -45,6 +45,9 @@ website: # full URL, e.g. https://example.org
 orcid: # iD only, e.g. 0000-0002-1825-0097
 github: # handle only, e.g. octocat
 
+roles:
+  - member
+
 # Free text after the closing "---" appears on your profile page. Don't repeat
 # the fields above. Markdown and Liquid are processed, so avoid "{{" and "{%".
 ---
