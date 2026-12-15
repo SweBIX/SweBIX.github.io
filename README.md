@@ -8,7 +8,7 @@ Add yourself to the members list in a pull request:
 
 1. Copy [`_members/_template.md`](_members/_template.md) to `_members/<first-name>-<last-name>.md` and fill it out, following the comments in the template.
 2. If one of your affiliations is missing, add it to `_organizations/`, based on [`_organizations/_template.md`](_organizations/_template.md).
-3. Open a pull request and ask an existing member to approve it.
+3. Open a pull request and ask an existing member to endorse it.
 
 See [Join us](https://swebix.github.io/#join-us) on the website for details.
 

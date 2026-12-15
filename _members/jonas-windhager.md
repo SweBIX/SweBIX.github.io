@@ -14,6 +14,10 @@ email: jonas.windhager@scilifelab.se
 website: https://www.windhager.io
 orcid: 0000-0002-2111-5291
 github: jwindhager
+
+roles:
+  - member
+  - moderator
 ---
 
 BioImage Analyst / Research Software Engineer (RSE) specialized in large-scale image analysis and spatial biology.
